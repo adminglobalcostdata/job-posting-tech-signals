@@ -1,0 +1,1117 @@
+[
+  {
+    "input": "https://job-boards.greenhouse.io/stripe",
+    "company": "Stripe",
+    "ats": "greenhouse",
+    "board_url": "https://job-boards.greenhouse.io/stripe",
+    "open_postings": 769,
+    "posted_last_30_days": 249,
+    "remote_share_percent": 14.6,
+    "departments": [
+      {
+        "name": "Account Executives (EMEA)",
+        "count": 53
+      },
+      {
+        "name": "Account Executives (APAC)",
+        "count": 28
+      },
+      {
+        "name": "General University",
+        "count": 25
+      },
+      {
+        "name": "Product Design",
+        "count": 14
+      },
+      {
+        "name": "Security Analytics",
+        "count": 13
+      },
+      {
+        "name": "Product Sales - MaaS",
+        "count": 13
+      },
+      {
+        "name": "GEO Sales HQ (NA)",
+        "count": 13
+      },
+      {
+        "name": "Solutions Architecture (EMEA)",
+        "count": 13
+      },
+      {
+        "name": "Marketing - PMM",
+        "count": 12
+      },
+      {
+        "name": "Customer Success Management",
+        "count": 12
+      },
+      {
+        "name": "GEO Sales HQ (EMEA)",
+        "count": 12
+      },
+      {
+        "name": "Platforms - Account Executives (NA)",
+        "count": 11
+      },
+      {
+        "name": "Product Sales - Payments",
+        "count": 11
+      },
+      {
+        "name": "Data Science",
+        "count": 11
+      },
+      {
+        "name": "Specialized Solutions Architecture",
+        "count": 11
+      },
+      {
+        "name": "Marketing - Marketing Operations",
+        "count": 10
+      },
+      {
+        "name": "Recruiting",
+        "count": 10
+      },
+      {
+        "name": "AMER Delivery",
+        "count": 10
+      },
+      {
+        "name": "Metronome - R&D",
+        "count": 10
+      },
+      {
+        "name": "Global Business Services",
+        "count": 9
+      }
+    ],
+    "locations": [
+      {
+        "name": "Dublin",
+        "count": 59
+      },
+      {
+        "name": "Singapore",
+        "count": 52
+      },
+      {
+        "name": "London",
+        "count": 34
+      },
+      {
+        "name": "Bengaluru",
+        "count": 25
+      },
+      {
+        "name": "N/A",
+        "count": 25
+      },
+      {
+        "name": "Mexico City",
+        "count": 19
+      },
+      {
+        "name": "Toronto",
+        "count": 19
+      },
+      {
+        "name": "Chicago",
+        "count": 17
+      },
+      {
+        "name": "San Francisco",
+        "count": 15
+      },
+      {
+        "name": "US-Remote",
+        "count": 13
+      },
+      {
+        "name": "US",
+        "count": 13
+      },
+      {
+        "name": "Bangalore",
+        "count": 10
+      },
+      {
+        "name": "New York",
+        "count": 10
+      },
+      {
+        "name": "Tokyo",
+        "count": 9
+      },
+      {
+        "name": "Dublin, Ireland",
+        "count": 9
+      }
+    ],
+    "seniority": [
+      {
+        "name": "mid / unspecified",
+        "count": 452
+      },
+      {
+        "name": "manager / lead",
+        "count": 213
+      },
+      {
+        "name": "staff/principal",
+        "count": 52
+      },
+      {
+        "name": "director+",
+        "count": 24
+      },
+      {
+        "name": "intern",
+        "count": 19
+      },
+      {
+        "name": "senior",
+        "count": 9
+      }
+    ],
+    "technologies": [
+      {
+        "name": "SQL",
+        "count": 152,
+        "share": 19.8
+      },
+      {
+        "name": "Python",
+        "count": 89,
+        "share": 11.6
+      },
+      {
+        "name": "Ruby",
+        "count": 86,
+        "share": 11.2
+      },
+      {
+        "name": "Java",
+        "count": 76,
+        "share": 9.9
+      },
+      {
+        "name": "Machine learning",
+        "count": 60,
+        "share": 7.8
+      },
+      {
+        "name": "LLMs",
+        "count": 54,
+        "share": 7
+      },
+      {
+        "name": "Salesforce",
+        "count": 48,
+        "share": 6.2
+      },
+      {
+        "name": "Go",
+        "count": 42,
+        "share": 5.5
+      },
+      {
+        "name": "JavaScript",
+        "count": 35,
+        "share": 4.6
+      },
+      {
+        "name": "AWS",
+        "count": 32,
+        "share": 4.2
+      },
+      {
+        "name": "React",
+        "count": 26,
+        "share": 3.4
+      },
+      {
+        "name": "Scala",
+        "count": 25,
+        "share": 3.3
+      },
+      {
+        "name": "Spark",
+        "count": 21,
+        "share": 2.7
+      },
+      {
+        "name": "TypeScript",
+        "count": 18,
+        "share": 2.3
+      },
+      {
+        "name": "Databricks",
+        "count": 16,
+        "share": 2.1
+      },
+      {
+        "name": "Swift",
+        "count": 16,
+        "share": 2.1
+      },
+      {
+        "name": "Kubernetes",
+        "count": 16,
+        "share": 2.1
+      },
+      {
+        "name": "Tableau",
+        "count": 15,
+        "share": 2
+      },
+      {
+        "name": "CI/CD",
+        "count": 15,
+        "share": 2
+      },
+      {
+        "name": "C++",
+        "count": 14,
+        "share": 1.8
+      },
+      {
+        "name": "Node.js",
+        "count": 12,
+        "share": 1.6
+      },
+      {
+        "name": "GCP",
+        "count": 11,
+        "share": 1.4
+      },
+      {
+        "name": "Android",
+        "count": 11,
+        "share": 1.4
+      },
+      {
+        "name": "Jira",
+        "count": 11,
+        "share": 1.4
+      },
+      {
+        "name": "Azure",
+        "count": 11,
+        "share": 1.4
+      },
+      {
+        "name": "NetSuite",
+        "count": 11,
+        "share": 1.4
+      },
+      {
+        "name": "React Native",
+        "count": 10,
+        "share": 1.3
+      },
+      {
+        "name": "Kotlin",
+        "count": 9,
+        "share": 1.2
+      },
+      {
+        "name": "GraphQL",
+        "count": 9,
+        "share": 1.2
+      },
+      {
+        "name": "Figma",
+        "count": 9,
+        "share": 1.2
+      },
+      {
+        "name": "MongoDB",
+        "count": 9,
+        "share": 1.2
+      },
+      {
+        "name": "iOS",
+        "count": 8,
+        "share": 1
+      },
+      {
+        "name": "gRPC",
+        "count": 8,
+        "share": 1
+      },
+      {
+        "name": "Spring",
+        "count": 8,
+        "share": 1
+      },
+      {
+        "name": "C#",
+        "count": 8,
+        "share": 1
+      },
+      {
+        "name": "Docker",
+        "count": 7,
+        "share": 0.9
+      },
+      {
+        "name": "Workday",
+        "count": 7,
+        "share": 0.9
+      },
+      {
+        "name": "RAG",
+        "count": 7,
+        "share": 0.9
+      },
+      {
+        "name": "Linux",
+        "count": 6,
+        "share": 0.8
+      },
+      {
+        "name": "PCI DSS",
+        "count": 5,
+        "share": 0.7
+      },
+      {
+        "name": "Splunk",
+        "count": 5,
+        "share": 0.7
+      },
+      {
+        "name": "GitHub",
+        "count": 5,
+        "share": 0.7
+      },
+      {
+        "name": "Airflow",
+        "count": 4,
+        "share": 0.5
+      },
+      {
+        "name": "PHP",
+        "count": 4,
+        "share": 0.5
+      },
+      {
+        "name": "Snowflake",
+        "count": 3,
+        "share": 0.4
+      },
+      {
+        "name": "GDPR",
+        "count": 3,
+        "share": 0.4
+      },
+      {
+        "name": "SOC 2",
+        "count": 3,
+        "share": 0.4
+      },
+      {
+        "name": "Terraform",
+        "count": 3,
+        "share": 0.4
+      },
+      {
+        "name": "SAP",
+        "count": 3,
+        "share": 0.4
+      },
+      {
+        "name": "MySQL",
+        "count": 3,
+        "share": 0.4
+      }
+    ],
+    "initiatives": [
+      {
+        "initiative": "Développer et renforcer une infrastructure financière programmable permettant aux entreprises de toutes tailles de démarrer, accepter les paiements et accélérer leur croissance",
+        "evidence": "Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+        "teams": [
+          "Product Design",
+          "Engineering",
+          "Account Executives"
+        ]
+      },
+      {
+        "initiative": "Créer et déployer un produit de facturation basé sur l'utilisation nommé Metronome pour aider les entreprises logiciel à offrir des modèles flexibles de tarification et simplifier la gestion financière",
+        "evidence": "Metronome is a usage-based billing platform and a Stripe product. It helps modern software companies launch products faster, offer flexible pricing models, and streamline finance workflows.",
+        "teams": [
+          "Metronome - R&D",
+          "Solutions Architecture"
+        ]
+      },
+      {
+        "initiative": "Construire une nouvelle plateforme de paiements utilisant les stablecoins pour faciliter des paiements internationaux plus rapides et moins coûteux via Bridge",
+        "evidence": "We're creating an entirely new payments platform, built with stablecoins, to simplify global money movement. Bridge enables faster, cheaper payments and borderless access to dollars via stablecoins.",
+        "teams": [
+          "Bridge - R&D",
+          "Account Executives",
+          "Solutions Architecture"
+        ]
+      },
+      {
+        "initiative": "Renforcer la vente et la monétisation des startups IA par un focus dédié sur ce segment avec une équipe spécialisée en ventes IA",
+        "evidence": "The AI GTM team is focused on helping AI-native businesses monetize and scale.",
+        "teams": [
+          "GEO Sales HQ (EMEA)",
+          "GEO Sales HQ (NA)"
+        ]
+      },
+      {
+        "initiative": "Intégrer massivement l’intelligence artificielle dans les opérations marketing pour automatiser et optimiser les processus via une équipe de Forward Deployed AI Accelerators",
+        "evidence": "The Stripe Marketing organization is undergoing a fundamental transformation in how it works. We're building a team of Forward Deployed AI Accelerators (FDAs) embedded directly with marketing cohorts to make AI the default mode for all work.",
+        "teams": [
+          "Marketing - Marketing Operations"
+        ]
+      },
+      {
+        "initiative": "Développer des solutions avancées anti-fraude combinant machine learning et intelligence artificielle au sein de Radar",
+        "evidence": "Radar helps businesses prevent payments fraud and abuse while enabling legitimate customers to transact with confidence. We combine machine learning and AI with the intelligence of Stripe’s global network.",
+        "teams": [
+          "Radar - Engineering",
+          "Security Analytics"
+        ]
+      },
+      {
+        "initiative": "Développer des solutions d'automatisation interne mixant AI et scripts pour augmenter la productivité des systèmes internes comme Finance, Accounting, People, Legal et Sales",
+        "evidence": "We build solutions to transform core processes for Finance, Accounting, People, Legal, Sales, Marketing, and more. We orchestrate the full automation lifecycle, using artificial intelligence (AI) for planning, analysis, and reasoning, and deterministic scripts, code, and pipelines for reliable and trustworthy execution.",
+        "teams": [
+          "Finance Systems",
+          "Internal Systems Automations Platform"
+        ]
+      }
+    ],
+    "signals": [
+      {
+        "type": "AI adoption",
+        "signal": "Intégration poussée de l'IA dans les opérations marketing pour automatiser et accélérer les workflows",
+        "evidence": "We're building a team of Forward Deployed AI Accelerators (FDAs) embedded directly with marketing cohorts to make AI the default mode for all work."
+      },
+      {
+        "type": "new product",
+        "signal": "Lancement de Metronome, une plateforme de facturation basée sur l'utilisation conçue pour les logiciels modernes",
+        "evidence": "Metronome is a usage-based billing platform and a Stripe product."
+      },
+      {
+        "type": "new product",
+        "signal": "Création d'un système de paiement stablecoin nommé Bridge pour les paiements transfrontaliers plus rapides et économiques",
+        "evidence": "We're creating an entirely new payments platform, built with stablecoins, to simplify global money movement."
+      },
+      {
+        "type": "scaling infrastructure",
+        "signal": "Élargissement du coverage commercial sur les startups IA avec des équipes dédiées en EMEA et Amériques",
+        "evidence": "The AI GTM team is focused on helping AI-native businesses monetize and scale."
+      },
+      {
+        "type": "security and compliance",
+        "signal": "Renforcement des outils et technologies pour prévenir la fraude sur les paiements via Radar",
+        "evidence": "Radar helps businesses prevent payments fraud and abuse while enabling legitimate customers to transact with confidence."
+      },
+      {
+        "type": "migration or re-platforming",
+        "signal": "Automatisation et refonte progressive des systèmes internes critiques avec une plateforme combinant IA et scripts fiables",
+        "evidence": "We orchestrate the full automation lifecycle, using artificial intelligence (AI) for planning, analysis, and reasoning, and deterministic scripts, code, and pipelines."
+      },
+      {
+        "type": "go-to-market build-out",
+        "signal": "Recrutement massif dans les équipes commerciales EMEA, APAC et AMER pour accélérer croissance et pénétration marché",
+        "evidence": "Great volume of job postings for Account Executives in EMEA (53), APAC (28), and Americas"
+      }
+    ],
+    "likely_needs": [
+      {
+        "need": "Outils d'automatisation IA pour les processus marketing et opérationnels",
+        "because": "Adoption massive de l'IA dans les équipes marketing et systèmes internes"
+      },
+      {
+        "need": "Solutions de sécurité avancées pour la détection et prévention de la fraude",
+        "because": "Renforcement continu de la plateforme Radar pour la lutte contre la fraude"
+      },
+      {
+        "need": "Services et technologies pour les paiements en stablecoins",
+        "because": "Développement de la plateforme Bridge pour faciliter les paiements transfrontaliers"
+      },
+      {
+        "need": "Outils de gestion et facturation flexibles basés sur l'utilisation",
+        "because": "Lancement de Metronome, plateforme de facturation usage-based"
+      },
+      {
+        "need": "Solutions de formation et accompagnement commercial spécialisées dans l'IA",
+        "because": "Développement d'équipes commerciales dédiées aux startups IA"
+      }
+    ],
+    "summary": "Stripe se concentre sur l'extension de son infrastructure financière programmable, en intégrant des technologies d'IA avancées dans le marketing, la facturation, la sécurité et les paiements, notamment via des produits comme Metronome et Bridge. L'entreprise recrute fortement dans les ventes, solutions architecturales, et l'analytics, avec une forte empreinte en EMEA, APAC, et Amériques, et attire particulièrement les profils liés à l'IA et à la sécurité. Pour un fournisseur, cela signifie une demande accrue en solutions IA, sécurité anti-fraude, paiement numérique innovant, et accompagnement commercial spécialisé.",
+    "postings_read_by_ai": 40,
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_tokens": 11165,
+    "analyzed_at": "2026-11-26T15:50:40.004Z"
+  },
+  {
+    "input": "datadog",
+    "company": "Datadog",
+    "ats": "greenhouse",
+    "board_url": "https://job-boards.greenhouse.io/datadog",
+    "open_postings": 391,
+    "posted_last_30_days": 79,
+    "remote_share_percent": 15.9,
+    "departments": [
+      {
+        "name": "Enterprise Sales",
+        "count": 85
+      },
+      {
+        "name": "Enterprise Sales Engineering",
+        "count": 28
+      },
+      {
+        "name": "Commercial Sales",
+        "count": 23
+      },
+      {
+        "name": "Dev Eng",
+        "count": 19
+      },
+      {
+        "name": "People",
+        "count": 18
+      },
+      {
+        "name": "Mid-Market Sales",
+        "count": 18
+      },
+      {
+        "name": "Commercial & Mid-Market Sales Engineering",
+        "count": 16
+      },
+      {
+        "name": "Business Recruiting",
+        "count": 16
+      },
+      {
+        "name": "Product Management",
+        "count": 16
+      },
+      {
+        "name": "Leadership",
+        "count": 13
+      },
+      {
+        "name": "Technical Post Sales",
+        "count": 13
+      },
+      {
+        "name": "Commercial Customer Success",
+        "count": 12
+      },
+      {
+        "name": "Community",
+        "count": 12
+      },
+      {
+        "name": "Sales Development",
+        "count": 11
+      },
+      {
+        "name": "Finance",
+        "count": 10
+      },
+      {
+        "name": "Channels & Alliances",
+        "count": 10
+      },
+      {
+        "name": "Support Engineering",
+        "count": 9
+      },
+      {
+        "name": "GTM Enablement",
+        "count": 7
+      },
+      {
+        "name": "Legal Operations",
+        "count": 6
+      },
+      {
+        "name": "Product Design",
+        "count": 6
+      }
+    ],
+    "locations": [
+      {
+        "name": "New York, New York, USA",
+        "count": 78
+      },
+      {
+        "name": "Tokyo, Japan",
+        "count": 32
+      },
+      {
+        "name": "Paris, France",
+        "count": 19
+      },
+      {
+        "name": "Singapore, Singapore",
+        "count": 19
+      },
+      {
+        "name": "Boston, Massachusetts, USA",
+        "count": 18
+      },
+      {
+        "name": "Boston, Massachusetts, USA; New York, New York, USA",
+        "count": 16
+      },
+      {
+        "name": "Denver, Colorado, USA",
+        "count": 12
+      },
+      {
+        "name": "Sao Paulo, Brazil",
+        "count": 11
+      },
+      {
+        "name": "San Francisco, California, USA",
+        "count": 11
+      },
+      {
+        "name": "Amsterdam, The Netherlands; Dublin, Ireland",
+        "count": 9
+      },
+      {
+        "name": "Seoul, South Korea",
+        "count": 8
+      },
+      {
+        "name": "London, United Kingdom",
+        "count": 8
+      },
+      {
+        "name": "Bangalore, India",
+        "count": 7
+      },
+      {
+        "name": "Sydney, Australia",
+        "count": 6
+      },
+      {
+        "name": "New York, New York, USA; San Francisco, California, USA",
+        "count": 6
+      }
+    ],
+    "seniority": [
+      {
+        "name": "mid / unspecified",
+        "count": 180
+      },
+      {
+        "name": "manager / lead",
+        "count": 95
+      },
+      {
+        "name": "senior",
+        "count": 71
+      },
+      {
+        "name": "director+",
+        "count": 25
+      },
+      {
+        "name": "staff/principal",
+        "count": 15
+      },
+      {
+        "name": "intern",
+        "count": 5
+      }
+    ],
+    "technologies": [
+      {
+        "name": "Datadog",
+        "count": 391,
+        "share": 100
+      },
+      {
+        "name": "Kubernetes",
+        "count": 54,
+        "share": 13.8
+      },
+      {
+        "name": "AWS",
+        "count": 46,
+        "share": 11.8
+      },
+      {
+        "name": "GCP",
+        "count": 45,
+        "share": 11.5
+      },
+      {
+        "name": "Azure",
+        "count": 45,
+        "share": 11.5
+      },
+      {
+        "name": "Python",
+        "count": 33,
+        "share": 8.4
+      },
+      {
+        "name": "Spring",
+        "count": 24,
+        "share": 6.1
+      },
+      {
+        "name": "Machine learning",
+        "count": 19,
+        "share": 4.9
+      },
+      {
+        "name": "LLMs",
+        "count": 19,
+        "share": 4.9
+      },
+      {
+        "name": "Salesforce",
+        "count": 19,
+        "share": 4.9
+      },
+      {
+        "name": "CI/CD",
+        "count": 18,
+        "share": 4.6
+      },
+      {
+        "name": "Ruby",
+        "count": 16,
+        "share": 4.1
+      },
+      {
+        "name": "PHP",
+        "count": 16,
+        "share": 4.1
+      },
+      {
+        "name": "Linux",
+        "count": 14,
+        "share": 3.6
+      },
+      {
+        "name": "Docker",
+        "count": 13,
+        "share": 3.3
+      },
+      {
+        "name": "JavaScript",
+        "count": 13,
+        "share": 3.3
+      },
+      {
+        "name": "Java",
+        "count": 12,
+        "share": 3.1
+      },
+      {
+        "name": "Go",
+        "count": 12,
+        "share": 3.1
+      },
+      {
+        "name": "SQL",
+        "count": 11,
+        "share": 2.8
+      },
+      {
+        "name": "Node.js",
+        "count": 9,
+        "share": 2.3
+      },
+      {
+        "name": "Workday",
+        "count": 9,
+        "share": 2.3
+      },
+      {
+        "name": "Tableau",
+        "count": 9,
+        "share": 2.3
+      },
+      {
+        "name": "Jira",
+        "count": 9,
+        "share": 2.3
+      },
+      {
+        "name": "Rust",
+        "count": 8,
+        "share": 2
+      },
+      {
+        "name": "C#",
+        "count": 6,
+        "share": 1.5
+      },
+      {
+        "name": "NetSuite",
+        "count": 6,
+        "share": 1.5
+      },
+      {
+        "name": "C++",
+        "count": 5,
+        "share": 1.3
+      },
+      {
+        "name": "GitHub",
+        "count": 5,
+        "share": 1.3
+      },
+      {
+        "name": "CUDA",
+        "count": 4,
+        "share": 1
+      },
+      {
+        "name": "Terraform",
+        "count": 4,
+        "share": 1
+      },
+      {
+        "name": "Ansible",
+        "count": 4,
+        "share": 1
+      },
+      {
+        "name": "Kafka",
+        "count": 4,
+        "share": 1
+      },
+      {
+        "name": "Zendesk",
+        "count": 4,
+        "share": 1
+      },
+      {
+        "name": "PyTorch",
+        "count": 3,
+        "share": 0.8
+      },
+      {
+        "name": "Figma",
+        "count": 3,
+        "share": 0.8
+      },
+      {
+        "name": "Power BI",
+        "count": 3,
+        "share": 0.8
+      },
+      {
+        "name": "Snowflake",
+        "count": 3,
+        "share": 0.8
+      },
+      {
+        "name": "Redis",
+        "count": 3,
+        "share": 0.8
+      },
+      {
+        "name": "Cassandra",
+        "count": 3,
+        "share": 0.8
+      },
+      {
+        "name": "TensorFlow",
+        "count": 2,
+        "share": 0.5
+      },
+      {
+        "name": "SOC 2",
+        "count": 2,
+        "share": 0.5
+      },
+      {
+        "name": "GDPR",
+        "count": 2,
+        "share": 0.5
+      },
+      {
+        "name": "Elasticsearch",
+        "count": 2,
+        "share": 0.5
+      },
+      {
+        "name": "ISO 27001",
+        "count": 1,
+        "share": 0.3
+      },
+      {
+        "name": "HIPAA",
+        "count": 1,
+        "share": 0.3
+      },
+      {
+        "name": "PCI DSS",
+        "count": 1,
+        "share": 0.3
+      },
+      {
+        "name": "RAG",
+        "count": 1,
+        "share": 0.3
+      },
+      {
+        "name": "Flink",
+        "count": 1,
+        "share": 0.3
+      },
+      {
+        "name": "PostgreSQL",
+        "count": 1,
+        "share": 0.3
+      },
+      {
+        "name": "dbt",
+        "count": 1,
+        "share": 0.3
+      }
+    ],
+    "initiatives": [
+      {
+        "initiative": "Développement de modèles d'IA avancés pour l'observabilité cloud et la sécurité",
+        "evidence": "Observability Foundation Models – Building state-of-the-art models for advanced forecasting, anomaly detection, and multi-modal telemetry analysis (logs, metrics, traces, etc.)",
+        "teams": [
+          "Dev Eng",
+          "Product Management"
+        ]
+      },
+      {
+        "initiative": "Développement de modèles décisionnels hybrides multimodaux natifs pour l'observabilité",
+        "evidence": "Observability Native Decision Models – Developing multimodal (logs, traces, metrics, text, images, ...) hybrid decision and reasoning models",
+        "teams": [
+          "Dev Eng",
+          "Product Management"
+        ]
+      },
+      {
+        "initiative": "Expansion de l'équipe de Forward Deployed Engineering pour déploiements à grande échelle et migrations",
+        "evidence": "helping customers get to value faster... deploying Datadog at scale, migrating customers off legacy platforms, and optimizing existing observability setups",
+        "teams": [
+          "Technical Post Sales",
+          "Dev Eng"
+        ]
+      },
+      {
+        "initiative": "Renforcement de la stratégie et de la roadmap produit pour la plateforme de sécurité unifiée",
+        "evidence": "lead and own product strategy and roadmap for shared security platform capabilities supporting the complete Datadog security portfolio",
+        "teams": [
+          "Product Management"
+        ]
+      },
+      {
+        "initiative": "Optimisation des programmes de certification pour devenir la référence de l'industrie",
+        "evidence": "elevate the Datadog Certified practitioner program into the leading industry credential",
+        "teams": [
+          "Community"
+        ]
+      },
+      {
+        "initiative": "Développement et automatisation des outils internes liés à l'IA et à l'intégration système",
+        "evidence": "Build and ship: Architect, build, and maintain production-grade integrations, automations, agents, and internal apps",
+        "teams": [
+          "Enterprise Technology"
+        ]
+      },
+      {
+        "initiative": "Évolution et expansion du modèle opérationnel des Forward Deployed Engineers",
+        "evidence": "Evolve and scale the FDE operating model end to end: engagement intake, scoping, sprint delivery, handoff",
+        "teams": [
+          "Corporate Development"
+        ]
+      },
+      {
+        "initiative": "Mise en place de méthodologies et d'outils pour gérer la conformité réglementaire à grande échelle",
+        "evidence": "scaling Datadog’s security and compliance posture through automation, tooling, and engineering excellence",
+        "teams": [
+          "Security"
+        ]
+      }
+    ],
+    "signals": [
+      {
+        "type": "AI adoption",
+        "signal": "Intensification des investissements dans la recherche et le développement de solutions IA pour l'observabilité et la sécurité",
+        "evidence": "Datadog AI Research ( DAIR ) pursues ambitious, high-risk, high-reward research initiatives"
+      },
+      {
+        "type": "scaling infrastructure",
+        "signal": "Augmentation des capacités d'implémentation client à grande échelle et migration depuis des plateformes héritées",
+        "evidence": "deploying Datadog at scale, migrating customers off legacy platforms"
+      },
+      {
+        "type": "go-to-market build-out",
+        "signal": "Renforcement des équipes de vente Enterprise, Mid-Market, Commercial, et leur soutien technique à l'international",
+        "evidence": "hiring for Enterprise Sales, Enterprise Sales Engineering, Commercial Sales, Mid-Market Sales, Commercial & Mid-Market Sales Engineering"
+      },
+      {
+        "type": "security and compliance",
+        "signal": "Focus accru sur l'automatisation de la conformité et la sécurisation de la plateforme cloud-native",
+        "evidence": "Our GRC function is a critical partner... ensuring that Datadog not only meets rigorous global regulatory standards"
+      },
+      {
+        "type": "go-to-market build-out",
+        "signal": "Développement des programmes de certification et formation pour renforcer l'écosystème client",
+        "evidence": "take ownership of the strategy, execution, and expansion of our current certification initiatives"
+      },
+      {
+        "type": "go-to-market build-out",
+        "signal": "Déploiement d'une stratégie globale de marketing terrain et partenaire dans des régions spécifiques (APJ, Inde, Amériques)",
+        "evidence": "build and run an integrated, multi-channel field marketing program... build and lead our go-to-market strategy with key partners across the India region"
+      },
+      {
+        "type": "new product",
+        "signal": "Lancement d'outils et produits nouveaux intégrant des modèles d'IA et apprentissage automatique",
+        "evidence": "building AI-powered features within the Datadog platform... improving machine learning models, developing new AI capabilities"
+      },
+      {
+        "type": "migration or re-platforming",
+        "signal": "Support technique renforcé pour accompagner les clients dans leur migration des plateformes legacy vers Datadog",
+        "evidence": "deploying Datadog at scale, migrating customers off legacy platforms"
+      }
+    ],
+    "likely_needs": [
+      {
+        "need": "Solutions avancées d'IA et apprentissage automatique pour l'analyse de la télémétrie",
+        "because": "Intensification des initiatives de recherche en IA et développement de modèles d'observabilité"
+      },
+      {
+        "need": "Outils d'automatisation de la conformité et de sécurité cloud-native",
+        "because": "Focus sur la conformité réglementaire et automatisation dans l'infrastructure de sécurité"
+      },
+      {
+        "need": "Solutions d'intégration et migration assistées vers leur plateforme",
+        "because": "Expansion des services de déploiement à grande échelle et migration hors plateformes legacy"
+      },
+      {
+        "need": "Plateformes de formation et certification pour partenaires et clients",
+        "because": "Développement et expansion du programme de certification Datadog"
+      },
+      {
+        "need": "Outils de gestion et d'analyse des ventes avec intégration d'IA",
+        "because": "Croissance et optimisation des équipes commerciales et du support technique"
+      }
+    ],
+    "summary": "Datadog se concentre actuellement sur le développement de modèles d'intelligence artificielle avancés pour améliorer l'observabilité cloud et la sécurité, ainsi que sur le déploiement à grande échelle et la migration des clients depuis des plateformes existantes. L'entreprise recrute massivement dans les équipes de vente (Enterprise, Mid-Market, Commercial) et les équipes techniques associées, ainsi que dans la gestion de la conformité et des programmes de certification. Pour un fournisseur, cela signifie une opportunité pour proposer des solutions d'IA, d'automatisation de la conformité, d'aide à la migration, ainsi que des plateformes de formation et des outils d'aide à la vente intégrant l'IA.",
+    "postings_read_by_ai": 40,
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_tokens": 12170,
+    "analyzed_at": "2026-11-26T15:50:59.290Z"
+  }
+]
