@@ -273,3 +273,13 @@ Pay per company analysed. The AI call runs through Apify's OpenRouter integratio
 
 ## Feedback
 Found a wrong result or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+
+Same theme:
+- [EU Tender Bid Qualifier: Go/No-Go on TED Tenders](https://github.com/adminglobalcostdata/tender-bid-qualifier)
+- [Privacy Policy & Terms Change Explainer (AI)](https://github.com/adminglobalcostdata/policy-change-explainer)
+- [PDF Datasheet to Specs JSON: Any Manufacturer (AI)](https://github.com/adminglobalcostdata/datasheet-to-specs)
+- [Podcast & YouTube Sponsor Finder - Ads, Codes](https://github.com/adminglobalcostdata/podcast-youtube-sponsor-finder)
